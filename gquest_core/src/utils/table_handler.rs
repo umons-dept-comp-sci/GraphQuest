@@ -107,12 +107,12 @@ impl QueryTable {
     }
 
     pub fn to_plaintext(&self) -> String {
-        let nb_cols = self.get_nb_cols();
-
         if !self.header_added {
             // Return Empty table
             return String::from(r"No values");
         }
+
+        let nb_cols = self.get_nb_cols();
 
         let mut res = String::new();
 
