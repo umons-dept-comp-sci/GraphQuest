@@ -366,6 +366,7 @@ fn sanitize_markdown(value: &str) -> String {
         san_value.push_str(match &c {
             '\\' => "\\\\",
             '|' => "\\|",
+            '_' => "\\_",
             _ => &c_str,
         });
     });
